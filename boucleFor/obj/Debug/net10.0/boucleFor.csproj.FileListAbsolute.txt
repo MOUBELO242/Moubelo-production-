@@ -1,0 +1,14 @@
+C:\Users\N\Documents\boucleFor\bin\Debug\net10.0\boucleFor.exe
+C:\Users\N\Documents\boucleFor\bin\Debug\net10.0\boucleFor.deps.json
+C:\Users\N\Documents\boucleFor\bin\Debug\net10.0\boucleFor.runtimeconfig.json
+C:\Users\N\Documents\boucleFor\bin\Debug\net10.0\boucleFor.dll
+C:\Users\N\Documents\boucleFor\bin\Debug\net10.0\boucleFor.pdb
+C:\Users\N\Documents\boucleFor\obj\Debug\net10.0\boucleFor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\N\Documents\boucleFor\obj\Debug\net10.0\boucleFor.AssemblyInfoInputs.cache
+C:\Users\N\Documents\boucleFor\obj\Debug\net10.0\boucleFor.AssemblyInfo.cs
+C:\Users\N\Documents\boucleFor\obj\Debug\net10.0\boucleFor.csproj.CoreCompileInputs.cache
+C:\Users\N\Documents\boucleFor\obj\Debug\net10.0\boucleFor.dll
+C:\Users\N\Documents\boucleFor\obj\Debug\net10.0\refint\boucleFor.dll
+C:\Users\N\Documents\boucleFor\obj\Debug\net10.0\boucleFor.pdb
+C:\Users\N\Documents\boucleFor\obj\Debug\net10.0\boucleFor.genruntimeconfig.cache
+C:\Users\N\Documents\boucleFor\obj\Debug\net10.0\ref\boucleFor.dll

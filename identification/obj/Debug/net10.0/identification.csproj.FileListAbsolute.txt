@@ -1,0 +1,14 @@
+C:\Users\N\Documents\identification\bin\Debug\net10.0\identification.exe
+C:\Users\N\Documents\identification\bin\Debug\net10.0\identification.deps.json
+C:\Users\N\Documents\identification\bin\Debug\net10.0\identification.runtimeconfig.json
+C:\Users\N\Documents\identification\bin\Debug\net10.0\identification.dll
+C:\Users\N\Documents\identification\bin\Debug\net10.0\identification.pdb
+C:\Users\N\Documents\identification\obj\Debug\net10.0\identification.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\N\Documents\identification\obj\Debug\net10.0\identification.AssemblyInfoInputs.cache
+C:\Users\N\Documents\identification\obj\Debug\net10.0\identification.AssemblyInfo.cs
+C:\Users\N\Documents\identification\obj\Debug\net10.0\identification.csproj.CoreCompileInputs.cache
+C:\Users\N\Documents\identification\obj\Debug\net10.0\identification.dll
+C:\Users\N\Documents\identification\obj\Debug\net10.0\refint\identification.dll
+C:\Users\N\Documents\identification\obj\Debug\net10.0\identification.pdb
+C:\Users\N\Documents\identification\obj\Debug\net10.0\identification.genruntimeconfig.cache
+C:\Users\N\Documents\identification\obj\Debug\net10.0\ref\identification.dll

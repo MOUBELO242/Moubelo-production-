@@ -1,0 +1,14 @@
+C:\Users\N\Documents\tailleTableau\bin\Debug\net10.0\tailleTableau.exe
+C:\Users\N\Documents\tailleTableau\bin\Debug\net10.0\tailleTableau.deps.json
+C:\Users\N\Documents\tailleTableau\bin\Debug\net10.0\tailleTableau.runtimeconfig.json
+C:\Users\N\Documents\tailleTableau\bin\Debug\net10.0\tailleTableau.dll
+C:\Users\N\Documents\tailleTableau\bin\Debug\net10.0\tailleTableau.pdb
+C:\Users\N\Documents\tailleTableau\obj\Debug\net10.0\tailleTableau.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\N\Documents\tailleTableau\obj\Debug\net10.0\tailleTableau.AssemblyInfoInputs.cache
+C:\Users\N\Documents\tailleTableau\obj\Debug\net10.0\tailleTableau.AssemblyInfo.cs
+C:\Users\N\Documents\tailleTableau\obj\Debug\net10.0\tailleTableau.csproj.CoreCompileInputs.cache
+C:\Users\N\Documents\tailleTableau\obj\Debug\net10.0\tailleTableau.dll
+C:\Users\N\Documents\tailleTableau\obj\Debug\net10.0\refint\tailleTableau.dll
+C:\Users\N\Documents\tailleTableau\obj\Debug\net10.0\tailleTableau.pdb
+C:\Users\N\Documents\tailleTableau\obj\Debug\net10.0\tailleTableau.genruntimeconfig.cache
+C:\Users\N\Documents\tailleTableau\obj\Debug\net10.0\ref\tailleTableau.dll

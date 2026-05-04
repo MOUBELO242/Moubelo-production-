@@ -1,0 +1,14 @@
+C:\Users\N\Documents\ssConversion\obj\Debug\net10.0\ssConversion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\N\Documents\ssConversion\obj\Debug\net10.0\ssConversion.AssemblyInfoInputs.cache
+C:\Users\N\Documents\ssConversion\obj\Debug\net10.0\ssConversion.AssemblyInfo.cs
+C:\Users\N\Documents\ssConversion\obj\Debug\net10.0\ssConversion.csproj.CoreCompileInputs.cache
+C:\Users\N\Documents\ssConversion\bin\Debug\net10.0\ssConversion.exe
+C:\Users\N\Documents\ssConversion\bin\Debug\net10.0\ssConversion.deps.json
+C:\Users\N\Documents\ssConversion\bin\Debug\net10.0\ssConversion.runtimeconfig.json
+C:\Users\N\Documents\ssConversion\bin\Debug\net10.0\ssConversion.dll
+C:\Users\N\Documents\ssConversion\bin\Debug\net10.0\ssConversion.pdb
+C:\Users\N\Documents\ssConversion\obj\Debug\net10.0\ssConversion.dll
+C:\Users\N\Documents\ssConversion\obj\Debug\net10.0\refint\ssConversion.dll
+C:\Users\N\Documents\ssConversion\obj\Debug\net10.0\ssConversion.pdb
+C:\Users\N\Documents\ssConversion\obj\Debug\net10.0\ssConversion.genruntimeconfig.cache
+C:\Users\N\Documents\ssConversion\obj\Debug\net10.0\ref\ssConversion.dll

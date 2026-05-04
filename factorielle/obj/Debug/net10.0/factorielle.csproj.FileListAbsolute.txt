@@ -1,0 +1,14 @@
+C:\Users\N\Documents\factorielle\bin\Debug\net10.0\factorielle.exe
+C:\Users\N\Documents\factorielle\bin\Debug\net10.0\factorielle.deps.json
+C:\Users\N\Documents\factorielle\bin\Debug\net10.0\factorielle.runtimeconfig.json
+C:\Users\N\Documents\factorielle\bin\Debug\net10.0\factorielle.dll
+C:\Users\N\Documents\factorielle\bin\Debug\net10.0\factorielle.pdb
+C:\Users\N\Documents\factorielle\obj\Debug\net10.0\factorielle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\N\Documents\factorielle\obj\Debug\net10.0\factorielle.AssemblyInfoInputs.cache
+C:\Users\N\Documents\factorielle\obj\Debug\net10.0\factorielle.AssemblyInfo.cs
+C:\Users\N\Documents\factorielle\obj\Debug\net10.0\factorielle.csproj.CoreCompileInputs.cache
+C:\Users\N\Documents\factorielle\obj\Debug\net10.0\factorielle.dll
+C:\Users\N\Documents\factorielle\obj\Debug\net10.0\refint\factorielle.dll
+C:\Users\N\Documents\factorielle\obj\Debug\net10.0\factorielle.pdb
+C:\Users\N\Documents\factorielle\obj\Debug\net10.0\factorielle.genruntimeconfig.cache
+C:\Users\N\Documents\factorielle\obj\Debug\net10.0\ref\factorielle.dll

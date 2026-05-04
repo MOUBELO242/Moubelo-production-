@@ -1,0 +1,14 @@
+C:\Users\N\Documents\multiplication\obj\Debug\net10.0\multiplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\N\Documents\multiplication\obj\Debug\net10.0\multiplication.AssemblyInfoInputs.cache
+C:\Users\N\Documents\multiplication\obj\Debug\net10.0\multiplication.AssemblyInfo.cs
+C:\Users\N\Documents\multiplication\obj\Debug\net10.0\multiplication.csproj.CoreCompileInputs.cache
+C:\Users\N\Documents\multiplication\bin\Debug\net10.0\multiplication.exe
+C:\Users\N\Documents\multiplication\bin\Debug\net10.0\multiplication.deps.json
+C:\Users\N\Documents\multiplication\bin\Debug\net10.0\multiplication.runtimeconfig.json
+C:\Users\N\Documents\multiplication\bin\Debug\net10.0\multiplication.dll
+C:\Users\N\Documents\multiplication\bin\Debug\net10.0\multiplication.pdb
+C:\Users\N\Documents\multiplication\obj\Debug\net10.0\multiplication.dll
+C:\Users\N\Documents\multiplication\obj\Debug\net10.0\refint\multiplication.dll
+C:\Users\N\Documents\multiplication\obj\Debug\net10.0\multiplication.pdb
+C:\Users\N\Documents\multiplication\obj\Debug\net10.0\multiplication.genruntimeconfig.cache
+C:\Users\N\Documents\multiplication\obj\Debug\net10.0\ref\multiplication.dll

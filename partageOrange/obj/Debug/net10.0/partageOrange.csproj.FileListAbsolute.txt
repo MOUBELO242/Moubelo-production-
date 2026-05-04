@@ -1,0 +1,14 @@
+C:\Users\N\Documents\partageOrange\bin\Debug\net10.0\partageOrange.exe
+C:\Users\N\Documents\partageOrange\bin\Debug\net10.0\partageOrange.deps.json
+C:\Users\N\Documents\partageOrange\bin\Debug\net10.0\partageOrange.runtimeconfig.json
+C:\Users\N\Documents\partageOrange\bin\Debug\net10.0\partageOrange.dll
+C:\Users\N\Documents\partageOrange\bin\Debug\net10.0\partageOrange.pdb
+C:\Users\N\Documents\partageOrange\obj\Debug\net10.0\partageOrange.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\N\Documents\partageOrange\obj\Debug\net10.0\partageOrange.AssemblyInfoInputs.cache
+C:\Users\N\Documents\partageOrange\obj\Debug\net10.0\partageOrange.AssemblyInfo.cs
+C:\Users\N\Documents\partageOrange\obj\Debug\net10.0\partageOrange.csproj.CoreCompileInputs.cache
+C:\Users\N\Documents\partageOrange\obj\Debug\net10.0\partageOrange.dll
+C:\Users\N\Documents\partageOrange\obj\Debug\net10.0\refint\partageOrange.dll
+C:\Users\N\Documents\partageOrange\obj\Debug\net10.0\partageOrange.pdb
+C:\Users\N\Documents\partageOrange\obj\Debug\net10.0\partageOrange.genruntimeconfig.cache
+C:\Users\N\Documents\partageOrange\obj\Debug\net10.0\ref\partageOrange.dll
